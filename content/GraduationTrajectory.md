@@ -59,12 +59,12 @@ The lectures are schedules on Wednesday, 5-7pm in room SP C1.112
 * Wed, 27 Jan: student topic presentations
 
 ### 4th Period
-* Wed, 3 Feb: TBA
+* Wed, 3 Feb: student topic presentations
 * Wed, 10 Feb: TBA 
-* Wed, 17 Feb: How to write a research proposal (Arianna Betti) [TBC] 
+* Wed, 17 Feb: TBA 
 * Wed, 24 Feb: Scientific Integrity - Martin Stokhof    
-* Wed, 3 March: TBA
-* Wed, 10 March: How to write a MoL thesis (with presentations by recent MoL graduates who are now ILLC PhD candidates) (TBC)
+* Wed, 3 March: How to write a research proposal (Arianna Betti)  
+* Wed, 10 March: How to write a MoL thesis (with presentations by recent MoL graduates who are now ILLC PhD candidates) [TBC]
 * Wed, 17 March: TBA
 * Wed, 24 March: TBA
 * Wed, 31 March: no class
